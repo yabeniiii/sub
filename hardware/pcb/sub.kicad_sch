@@ -2939,6 +2939,12 @@
 		(uuid "851d51a2-b6eb-499b-9f73-2adc281aeb67")
 	)
 	(junction
+		(at 224.79 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a2caf19-1a1d-45f6-b780-d59006e85183")
+	)
+	(junction
 		(at 172.72 186.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3276,6 +3282,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 95.25) (xy 261.62 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1541758b-7ecc-4ca0-9900-f78e784f6bd5")
+	)
+	(wire
+		(pts
 			(xy 50.8 46.99) (xy 91.44 46.99)
 		)
 		(stroke
@@ -3416,6 +3432,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 95.25) (xy 204.47 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c928ab5-be17-4ae7-b0a7-5027c8f69bfe")
+	)
+	(wire
+		(pts
 			(xy 266.7 72.39) (xy 267.97 72.39)
 		)
 		(stroke
@@ -3506,6 +3532,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 109.22) (xy 226.06 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bcf6338-3003-4dee-9f95-bee05722d868")
+	)
+	(wire
+		(pts
 			(xy 74.93 166.37) (xy 74.93 165.1)
 		)
 		(stroke
@@ -3556,7 +3592,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 109.22) (xy 226.06 109.22)
+			(xy 201.93 109.22) (xy 224.79 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3693,6 +3729,16 @@
 			(type default)
 		)
 		(uuid "5f31eb8e-9a4c-4a64-b185-30681a2dd472")
+	)
+	(wire
+		(pts
+			(xy 224.79 109.22) (xy 224.79 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "604017f0-2d6c-4852-9853-95c5cc6c1220")
 	)
 	(wire
 		(pts
@@ -3966,7 +4012,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 86.36) (xy 213.36 97.79)
+			(xy 213.36 86.36) (xy 213.36 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3996,6 +4042,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 116.84) (xy 224.79 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9afb84a7-3dbd-40e0-b9ba-b4d7e62a26e0")
+	)
+	(wire
+		(pts
 			(xy 266.7 72.39) (xy 266.7 97.79)
 		)
 		(stroke
@@ -4016,7 +4072,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 88.9) (xy 204.47 97.79)
+			(xy 204.47 88.9) (xy 204.47 90.17)
 		)
 		(stroke
 			(width 0)
@@ -4426,6 +4482,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 92.71) (xy 213.36 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9f89fb8-b33a-4932-a049-2080f01d6d52")
+	)
+	(wire
+		(pts
 			(xy 180.34 36.83) (xy 180.34 25.4)
 		)
 		(stroke
@@ -4586,6 +4652,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 90.17) (xy 222.25 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e07a9455-c4e1-45e1-94f7-ae27f769d4f7")
+	)
+	(wire
+		(pts
 			(xy 172.72 181.61) (xy 172.72 186.69)
 		)
 		(stroke
@@ -4656,7 +4732,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 83.82) (xy 222.25 97.79)
+			(xy 222.25 83.82) (xy 222.25 85.09)
 		)
 		(stroke
 			(width 0)
@@ -4955,6 +5031,73 @@
 		(uuid "f2bc6852-8b1a-4763-91a7-390fa3c5ff6a")
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 224.79 116.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01f6cf5e-b0cf-45ca-a010-e505c0b9e877")
+		(property "Reference" "#PWR082"
+			(at 224.79 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 224.79 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 224.79 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "91d3166a-a696-46ee-8343-6005f4ba66e8")
+		)
+		(instances
+			(project "sub"
+				(path "/8845da63-2e3a-42d2-96c7-18f2878af07b"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint_Flag")
 		(at 267.97 72.39 0)
 		(unit 1)
@@ -5002,6 +5145,15 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 267.97 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 267.97 72.39 0)
 			(effects
 				(font
@@ -5078,6 +5230,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 105.41 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "fa85bd26-64a4-4867-b169-5d84c33504b6")
 		)
@@ -5139,6 +5300,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 33.02 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 33.02 180.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5350,6 +5520,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 59.69 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a7be0080-b125-4ba9-9c54-2e4f4bbd0131")
 		)
@@ -5418,6 +5597,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 78.74 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "985a8150-c5dc-4190-b33d-845cf2f23df1")
 		)
@@ -5477,6 +5665,15 @@
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 177.8 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 177.8 20.32 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5622,6 +5819,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 267.97 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "cde42e35-cffb-4406-8f95-32a95b436901")
 		)
@@ -5702,6 +5908,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 222.25 87.63 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3c494cdf-d333-4b3a-9b33-3434e5a82f7d")
+		(property "Reference" "R32"
+			(at 224.79 86.3599 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 224.79 88.8999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 222.25 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 222.25 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 222.25 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 222.25 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "bd2c3fc9-6815-495c-9707-00eb1c7291c7")
+		)
+		(pin "1"
+			(uuid "5117e8d3-d40f-4d0c-bd2e-9a32e3cfa984")
+		)
+		(instances
+			(project "sub"
+				(path "/8845da63-2e3a-42d2-96c7-18f2878af07b"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 163.83 20.32 90)
 		(unit 1)
@@ -5748,6 +6032,15 @@
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 163.83 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 163.83 20.32 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5818,6 +6111,15 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 53.34 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 53.34 22.86 0)
 			(effects
 				(font
@@ -6026,6 +6328,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 231.14 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "43ff72c1-fc5e-4d0b-9ee7-556182972f34")
 		)
@@ -6092,6 +6403,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 33.02 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 33.02 182.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6168,6 +6488,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 167.64 176.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7db062e8-9af9-4b53-8561-cc8aded40be8")
 		)
@@ -6236,6 +6565,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 72.39 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "284c7a02-9c30-4e73-b01d-57931d8e77a3")
 		)
@@ -6243,6 +6581,84 @@
 			(project "sub"
 				(path "/8845da63-2e3a-42d2-96c7-18f2878af07b"
 					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 213.36 90.17 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "64fa31a1-52fb-4e5c-a007-d1083b704305")
+		(property "Reference" "R31"
+			(at 215.9 88.8999 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 215.9 91.4399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 213.36 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 213.36 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 213.36 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 213.36 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fa1a594c-9cf7-4eec-b2ba-3cb06dc2a49a")
+		)
+		(pin "1"
+			(uuid "af72b540-c703-41b0-a3cc-1f80146295d0")
+		)
+		(instances
+			(project "sub"
+				(path "/8845da63-2e3a-42d2-96c7-18f2878af07b"
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -6294,6 +6710,15 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 215.9 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 215.9 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6365,6 +6790,15 @@
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 264.16 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 264.16 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6515,6 +6949,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 85.09 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7961064f-7505-4383-8934-74887656c6c4")
 		)
@@ -6575,6 +7018,15 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 267.97 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 267.97 76.2 0)
 			(effects
 				(font
@@ -6718,6 +7170,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 97.79 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "19c2bdb9-dcac-4867-8d33-86113b078c7c")
 		)
@@ -6776,6 +7237,15 @@
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 251.46 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 251.46 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6995,6 +7465,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 236.22 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "153b0175-15db-4e06-b2b3-5b296f797d7b")
 		)
@@ -7005,6 +7484,84 @@
 			(project ""
 				(path "/8845da63-2e3a-42d2-96c7-18f2878af07b"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 204.47 92.71 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8da6f1dd-f5e7-4157-a885-5044af1a101a")
+		(property "Reference" "R30"
+			(at 207.01 91.4399 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 207.01 93.9799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 204.47 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 204.47 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 204.47 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 204.47 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c319e4f3-f53b-46d6-88db-3266886aa841")
+		)
+		(pin "1"
+			(uuid "c10cf978-350d-4fb0-b703-ca994e622faf")
+		)
+		(instances
+			(project "sub"
+				(path "/8845da63-2e3a-42d2-96c7-18f2878af07b"
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -7057,6 +7614,15 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 184.15 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 184.15 109.22 0)
 			(effects
 				(font
@@ -7124,6 +7690,15 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 184.15 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 184.15 114.3 0)
 			(effects
 				(font
@@ -7217,6 +7792,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 172.72 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d54c567f-a74b-4740-bdab-c332308de88a")
 		)
@@ -7287,6 +7871,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 180.34 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "581afa93-fe8d-431a-9a57-22138ee8d222")
 		)
@@ -7297,6 +7890,86 @@
 			(project "sub"
 				(path "/8845da63-2e3a-42d2-96c7-18f2878af07b"
 					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 224.79 113.03 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9bcb2ce9-1809-481b-bb5f-7d8a486b1b57")
+		(property "Reference" "R29"
+			(at 222.25 111.7599 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 222.25 114.2999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 224.79 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 224.79 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 224.79 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 224.79 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ab45dc3d-7227-4ee5-92a4-e54a80026314")
+		)
+		(pin "1"
+			(uuid "a83b4b66-26cc-4d80-944a-4bad4903966f")
+		)
+		(instances
+			(project ""
+				(path "/8845da63-2e3a-42d2-96c7-18f2878af07b"
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -7347,6 +8020,15 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 161.29 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 161.29 148.59 0)
 			(effects
 				(font
@@ -7426,6 +8108,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 110.49 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "defc29a6-90cd-47e1-b613-5e775fb809d7")
 		)
@@ -7485,6 +8176,15 @@
 			)
 		)
 		(property "Description" "Ultra-small, gel-filled, pressure sensor with stainless steel cap"
+			(at 67.31 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 67.31 180.34 0)
 			(effects
 				(font
@@ -7633,6 +8333,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 224.79 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "5e85ae33-38ae-464d-83c7-5e77a2dafbcd")
 		)
@@ -7698,6 +8407,15 @@
 		)
 		(property "Description" "Mounting Hole with connection"
 			(at 167.64 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 167.64 186.69 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7907,6 +8625,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 91.44 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9c0a7092-46d8-47ed-b668-4324ca7d5b17")
 		)
@@ -7965,6 +8692,15 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 207.01 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 207.01 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8112,6 +8848,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 190.5 20.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "366fd971-b91a-48ea-9f53-155ce201b1d2")
 		)
@@ -8174,6 +8919,15 @@
 		)
 		(property "Description" "Mounting Hole with connection"
 			(at 167.64 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 167.64 171.45 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8260,6 +9014,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 261.62 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d188cca0-34bc-4b0d-bac2-fc838d6f7b55")
+		(property "Reference" "#PWR083"
+			(at 261.62 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 261.62 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 261.62 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 261.62 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f3383e3b-dbec-495e-8271-7e2b5cbdd533")
+		)
+		(instances
+			(project "sub"
+				(path "/8845da63-2e3a-42d2-96c7-18f2878af07b"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint_Flag")
 		(at 267.97 83.82 0)
 		(unit 1)
@@ -8307,6 +9127,15 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 267.97 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 267.97 83.82 0)
 			(effects
 				(font
@@ -8383,6 +9212,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 66.04 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ecc82fdf-857f-4c13-b639-07cc2c5f68c7")
 		)
@@ -8442,6 +9280,15 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 116.84 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 116.84 148.59 0)
 			(effects
 				(font
@@ -8519,6 +9366,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 96.52 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1fc13f99-fa47-4063-843c-d5f3bae36d3e")
 		)
@@ -8581,6 +9437,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 74.93 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 74.93 168.91 0)
 			(effects
 				(font
@@ -8660,6 +9525,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 104.14 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "deb6c78a-e5d5-4fba-be94-bfebad719080")
 		)
@@ -8721,6 +9595,15 @@
 			)
 		)
 		(property "Description" "I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope"
+			(at 116.84 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 116.84 175.26 0)
 			(effects
 				(font
@@ -8835,6 +9718,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 67.31 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9d52d1d6-2023-4a99-88ed-5a866dfab326")
 		)
@@ -8897,6 +9789,15 @@
 		)
 		(property "Description" "Mounting Hole with connection"
 			(at 167.64 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 167.64 181.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)

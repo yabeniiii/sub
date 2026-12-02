@@ -4437,6 +4437,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 190.5 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "2bbc489a-e723-49e1-9470-1721fe7c234d")
 		)
@@ -4772,6 +4781,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 99.06 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "41e68488-7a97-4a3c-ae65-d47ebda2ceb9")
 		)
@@ -4848,6 +4866,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 173.99 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "29fd5b23-ad61-4726-8f6a-297890969b37")
 		)
@@ -4911,6 +4938,15 @@
 			)
 		)
 		(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 256KB flash, 64KB RAM, 84 MHz, 1.7-3.6V, 50 GPIO, LQFP64"
+			(at 148.59 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 148.59 105.41 0)
 			(effects
 				(font
@@ -5240,6 +5276,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 69.85 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "580dee28-4ad8-493b-b3d2-6273f9d05733")
 		)
@@ -5302,6 +5347,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 99.06 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 99.06 90.17 0)
 			(effects
 				(font
@@ -5437,6 +5491,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 165.1 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 165.1 53.34 0)
 			(effects
 				(font
@@ -5647,6 +5710,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 241.3 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "12"
 			(uuid "965cbf18-1da9-42ca-b237-a12364825992")
 		)
@@ -5743,6 +5815,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 111.76 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2c49d464-3806-4bdd-bc17-1dd73dcfbe5a")
 		)
@@ -5805,6 +5886,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 99.06 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 99.06 72.39 0)
 			(effects
 				(font
@@ -6014,6 +6104,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 196.85 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "515a7577-f0cc-481c-a65b-5359561a796b")
 		)
@@ -6084,6 +6183,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 182.88 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e748e468-9062-4c14-b28c-9c8094621e67")
 		)
@@ -6145,6 +6253,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 66.04 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 66.04 157.48 0)
 			(effects
 				(font
@@ -6495,6 +6612,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 190.5 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "25aadff2-4605-4901-816f-a101a394258f")
 		)
@@ -6556,6 +6682,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 196.85 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 196.85 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6699,6 +6834,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 156.21 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "4ec60641-ccc3-47f7-8276-963705bde78f")
 		)
@@ -6758,6 +6902,15 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 127 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 127 69.85 0)
 			(effects
 				(font
@@ -6835,6 +6988,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 129.54 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b235c49c-86a9-4876-ae62-96bcde72b13d")
 		)
@@ -6897,6 +7059,15 @@
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 250.19 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 250.19 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)

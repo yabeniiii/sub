@@ -3560,6 +3560,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 101.6 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "9a56d139-e961-41af-b857-fc6ac297c247")
 		)
@@ -3622,6 +3631,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 113.03 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 113.03 25.4 0)
 			(effects
 				(font
@@ -3698,6 +3716,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 162.56 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d3cade8d-7d9f-4422-8f37-0de006ee1653")
 		)
@@ -3761,6 +3788,15 @@
 			)
 		)
 		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+			(at 162.56 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 162.56 21.59 0)
 			(effects
 				(font
@@ -3880,7 +3916,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 146.05 21.59 0)
 			(effects
 				(font
@@ -3900,6 +3936,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 146.05 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 146.05 21.59 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3977,6 +4022,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 81.28 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "f4beba60-20db-4d24-9157-15d833202e2a")
 		)
@@ -4046,6 +4100,15 @@
 			)
 		)
 		(property "Sim.Pin" "1=K 2=A"
+			(at 87.63 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 87.63 46.99 0)
 			(effects
 				(font
@@ -4390,6 +4453,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 153.67 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "5a21d7ae-d2c8-4887-93ea-0837d1ade5a1")
 		)
@@ -4452,6 +4524,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 171.45 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 171.45 25.4 0)
 			(effects
 				(font
@@ -4795,6 +4876,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 17.78 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "b0f4387b-2761-44c3-a7ff-8881887f67d2")
 		)
@@ -4930,6 +5020,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 93.98 46.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "a5bcebd9-5c72-492d-98b3-88d0bc3e6c02")
 		)
@@ -4991,6 +5090,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 93.98 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 93.98 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5200,6 +5308,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 26.67 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "aef85938-368b-49fb-8f81-7cc700996161")
 		)
@@ -5262,6 +5379,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 171.45 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 171.45 49.53 0)
 			(effects
 				(font
@@ -5339,6 +5465,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 50.8 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "d010e187-4a92-443c-bca1-2e8b751e9a91")
 		)
@@ -5401,6 +5536,15 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 17.78 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 17.78 24.13 0)
 			(effects
 				(font
@@ -5545,6 +5689,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 101.6 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ea3fb523-a197-4072-a4bf-3c377d1940c8")
 		)
@@ -5680,6 +5833,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 17.78 50.8 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7e9f546e-9e41-41bf-9c63-f972730fe631")
 		)
@@ -5806,6 +5968,15 @@
 			)
 		)
 		(property "Description" "2A, 500kHz Buck DC/DC Converter, adjustable output voltage, TSOT-23-6"
+			(at 64.77 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 64.77 24.13 0)
 			(effects
 				(font
@@ -5963,6 +6134,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 43.18 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "17e8eda1-a824-4141-ac4a-b49f32c23cd0")
 		)
@@ -6024,6 +6204,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 149.86 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 149.86 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6166,6 +6355,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 86.36 21.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ab67dc1a-d7b1-4ca7-83ea-91ff4439ba3c")
 		)
@@ -6209,7 +6407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 133.35 21.59 0)
 			(effects
 				(font
@@ -6229,6 +6427,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 133.35 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 133.35 21.59 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6297,6 +6504,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 153.67 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 153.67 25.4 0)
 			(effects
 				(font
@@ -6509,6 +6725,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 121.92 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "2548733e-e96a-41d2-888d-2a6c29609cd6")
 		)
@@ -6571,6 +6796,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 91.44 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 91.44 25.4 0)
 			(effects
 				(font
@@ -6715,6 +6949,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 36.83 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "bc3ec477-fdae-40f3-8642-1bb96ad8894e")
 		)
@@ -6779,6 +7022,15 @@
 		)
 		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
 			(at 36.83 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
+			(at 36.83 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6859,6 +7111,15 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" ""
+			(at 26.67 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "13320a01-a9ab-42a7-b2e8-d10e6f64fbdb")
 		)
@@ -6928,6 +7189,15 @@
 			)
 		)
 		(property "Sim.Pin" "1=K 2=A"
+			(at 87.63 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" ""
 			(at 87.63 55.88 0)
 			(effects
 				(font
